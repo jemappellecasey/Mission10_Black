@@ -1,0 +1,16 @@
+namespace BowlingAPI.Models;
+
+public class Bowler
+{
+    public int BowlerID { get; set; }
+    public string BowlerLastName { get; set; } = string.Empty;
+    public string BowlerFirstName { get; set; } = string.Empty;
+    public string? BowlerMiddleInit { get; set; }
+    public string BowlerAddress { get; set; } = string.Empty;
+    public string BowlerCity { get; set; } = string.Empty;
+    public string BowlerState { get; set; } = string.Empty;
+    public string BowlerZip { get; set; } = string.Empty;
+    public string BowlerPhoneNumber { get; set; } = string.Empty;
+    public int TeamID { get; set; }
+    public Team? Team { get; set; }
+}

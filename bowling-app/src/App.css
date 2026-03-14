@@ -1,0 +1,62 @@
+.app {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-heading {
+  margin-bottom: 1.5rem;
+}
+
+.page-heading h1 {
+  margin-bottom: 0.5rem;
+}
+
+.page-heading p {
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.bowler-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.bowler-table th,
+.bowler-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.bowler-table th {
+  background: var(--code-bg);
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.bowler-table tbody tr:hover {
+  background: var(--accent-bg);
+}
+
+.bowler-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-message {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text);
+}
+
+.table-error {
+  color: #c00;
+}
